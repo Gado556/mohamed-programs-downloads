@@ -1,1 +1,67 @@
-{"installers": [{"asset": "Sanater-Setup.exe", "program": "sanater", "sha256": "d5b109563414f7d9ac516682a87ba1bfc705bd5ab5b941cf0ba7043b7ed377a7", "size": 158505064, "sourceUrl": "https://sanater-updates.garrebni.workers.dev/Sanater-Setup.exe", "tag": "sanater-v1.7.17", "version": "1.7.17"}, {"asset": "HRPro-Setup.exe", "program": "hr-pro", "sha256": "05a5b9bbf7570db64c608291df2a5105691a2684025d66677ca069a4d2d4cf34", "size": 158391614, "sourceUrl": "https://hr-server.garrebni.workers.dev/updates/HRPro-Setup.exe", "tag": "hr-pro-v1.1.0", "version": "1.1.0"}, {"asset": "AppBuilder-Setup.exe", "program": "appbuilder", "sha256": "e779e003c54baead91f0a108020d6218bb3652d5da6884aecef8cefa8652e656", "size": 158256077, "sourceUrl": "https://appbuilder-server.garrebni.workers.dev/updates/AppBuilder-Setup.exe", "tag": "appbuilder-v1.2.2", "version": "1.2.2"}, {"asset": "CRM-Setup.exe", "program": "crm", "sha256": "daa6985796cf160645fac918c153463f7244f9abd5fe0d9fa20181a45ddb2f6a", "size": 158263390, "sourceUrl": "https://crm-server.garrebni.workers.dev/updates/CRM-Setup.exe", "tag": "crm-v1.0.1", "version": "1.0.1"}, {"asset": "POS-Setup.exe", "program": "pos", "sha256": "ce2320c7dc051a47541d4060d9972b5fd1cfe3a26e15842c591ed3e47b33e465", "size": 158266553, "sourceUrl": "https://pos-server.garrebni.workers.dev/updates/POS-Setup.exe", "tag": "pos-v1.1.0", "version": "1.1.0"}, {"asset": "ERP-Setup.exe", "program": "erp", "sha256": "259b97233bfa64ec941d31b9ed89fb9d36ee261549df409a57965f0b81d0fca3", "size": 158218285, "sourceUrl": "https://erp-server.garrebni.workers.dev/updates/ERP-Setup.exe", "tag": "erp-v1.0.1", "version": "1.0.1"}, {"asset": "Moassasati-Setup.exe", "program": "moassasati", "sha256": "2285dd749636a0f4db1a16e76313cd7daacc3f81dc15cd3458bce9c76f3e32e7", "size": 158990994, "sourceUrl": "https://moassasati-server.garrebni.workers.dev/updates/Moassasati-Setup.exe", "tag": "moassasati-v1.0.1", "version": "1.0.1"}]}
+{
+  "installers": [
+    {
+      "asset": "Sanater-Setup.exe",
+      "program": "sanater",
+      "sha256": "d5b109563414f7d9ac516682a87ba1bfc705bd5ab5b941cf0ba7043b7ed377a7",
+      "size": 158505064,
+      "sourceUrl": "https://sanater-updates.garrebni.workers.dev/Sanater-Setup.exe",
+      "tag": "sanater-v1.7.17",
+      "version": "1.7.17"
+    },
+    {
+      "asset": "HRPro-Setup.exe",
+      "program": "hr-pro",
+      "sha256": "05a5b9bbf7570db64c608291df2a5105691a2684025d66677ca069a4d2d4cf34",
+      "size": 158391614,
+      "sourceUrl": "https://hr-server.garrebni.workers.dev/updates/HRPro-Setup.exe",
+      "tag": "hr-pro-v1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "asset": "AppBuilder-Setup.exe",
+      "program": "appbuilder",
+      "sha256": "e779e003c54baead91f0a108020d6218bb3652d5da6884aecef8cefa8652e656",
+      "size": 158256077,
+      "sourceUrl": "https://appbuilder-server.garrebni.workers.dev/updates/AppBuilder-Setup.exe",
+      "tag": "appbuilder-v1.2.2",
+      "version": "1.2.2"
+    },
+    {
+      "asset": "CRM-Setup.exe",
+      "program": "crm",
+      "sha256": "daa6985796cf160645fac918c153463f7244f9abd5fe0d9fa20181a45ddb2f6a",
+      "size": 158263390,
+      "sourceUrl": "https://crm-server.garrebni.workers.dev/updates/CRM-Setup.exe",
+      "tag": "crm-v1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "asset": "POS-Setup.exe",
+      "program": "pos",
+      "sha256": "ce2320c7dc051a47541d4060d9972b5fd1cfe3a26e15842c591ed3e47b33e465",
+      "size": 158266553,
+      "sourceUrl": "https://pos-server.garrebni.workers.dev/updates/POS-Setup.exe",
+      "tag": "pos-v1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "asset": "ERP-Setup.exe",
+      "program": "erp",
+      "sha256": "259b97233bfa64ec941d31b9ed89fb9d36ee261549df409a57965f0b81d0fca3",
+      "size": 158218285,
+      "sourceUrl": "https://erp-server.garrebni.workers.dev/updates/ERP-Setup.exe",
+      "tag": "erp-v1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "asset": "Moassasati-Setup.exe",
+      "program": "moassasati",
+      "sha256": "da916941fb551ba8ba3b6ffda350da06eeece1118f0aa9d6d08cefd209060fdb",
+      "size": 158993805,
+      "sourceUrl": "https://moassasati-server.garrebni.workers.dev/updates/Moassasati-Setup.exe",
+      "tag": "moassasati-v1.0.2",
+      "version": "1.0.2"
+    }
+  ]
+}
