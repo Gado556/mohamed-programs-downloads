@@ -1,0 +1,44 @@
+name: Publish program installers
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "releases.json"
+      - ".github/workflows/publish-installers.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Mirror installers to GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p downloads
+          python3 - <<'PY' > /tmp/installers.tsv
+          import json
+          data = json.load(open("releases.json"))
+          for item in data["installers"]:
+              print("\t".join([item["tag"], item["asset"], item["sourceUrl"], item["sha256"], str(item["size"]), item["program"], item["version"]]))
+          PY
+          while IFS=$'\t' read -r tag asset url sha size program version; do
+            echo "== $program $version ($asset)"
+            curl -fL --retry 5 -A "Mozilla/5.0" -o "downloads/$asset" "$url"
+            actual_size=$(stat -c%s "downloads/$asset")
+            actual_sha=$(sha256sum "downloads/$asset" | cut -d' ' -f1)
+            test "$actual_size" = "$size"
+            test "$actual_sha" = "$sha"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              gh release upload "$tag" "downloads/$asset" --clobber
+            else
+              gh release create "$tag" "downloads/$asset" --title "$program $version" --notes "Official Windows installer for $program $version. SHA-256: $sha"
+            fi
+            rm -f "downloads/$asset"
+          done < /tmp/installers.tsv
