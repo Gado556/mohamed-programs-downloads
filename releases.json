@@ -3,11 +3,11 @@
     {
       "asset": "Sanater-Setup.exe",
       "program": "sanater",
-      "sha256": "cafd87f377ea3b78b39ef11e4c5d73a2c1d30043fd20e156404874fe14f2e89e",
-      "size": 158510227,
+      "sha256": "5542ae9076bff5bd9707d2b422045c03d14afa9a128d449cdfdd7adc34d857a4",
+      "size": 158510253,
       "sourceUrl": "https://sanater-updates.garrebni.workers.dev/Sanater-Setup.exe",
-      "tag": "sanater-v1.7.25",
-      "version": "1.7.25"
+      "tag": "sanater-v1.7.26",
+      "version": "1.7.26"
     },
     {
       "asset": "HRPro-Setup.exe",
