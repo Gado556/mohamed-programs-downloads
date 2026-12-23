@@ -66,11 +66,11 @@
     {
       "asset": "Factory-Setup.exe",
       "program": "factory",
-      "sha256": "ce9a6791e90c9a34a25827f7bf4638589f832dc381234fb777419c4dcdd8e087",
-      "size": 158372481,
+      "sha256": "fd20ad740f532d6163e6c3e8fa2545ca7697727968d4a36b6357af6973021a31",
+      "size": 158376359,
       "sourceUrl": "https://factory-server.garrebni.workers.dev/updates/Factory-Setup.exe",
-      "tag": "factory-v2.0.0",
-      "version": "2.0.0"
+      "tag": "factory-v2.1.0",
+      "version": "2.1.0"
     }
   ]
 }
