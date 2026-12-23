@@ -75,11 +75,11 @@
     {
       "asset": "StorePro-Setup.exe",
       "program": "storepro",
-      "sha256": "3e7c94113a5e4fd1fc468a7fdc393ca7a387b642e564d6718e744d7417416259",
-      "size": 158165268,
+      "sha256": "ee8f7168b93c48240233c10fc2b745976c1103fae45b8afb5fca4f48cf283113",
+      "size": 158166809,
       "sourceUrl": "https://storepro-server.garrebni.workers.dev/updates/StorePro-Setup.exe",
-      "tag": "storepro-v1.0.0",
-      "version": "1.0.0"
+      "tag": "storepro-v1.1.0",
+      "version": "1.1.0"
     }
   ]
 }
